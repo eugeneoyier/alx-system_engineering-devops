@@ -1,1 +1,1 @@
-0-alias | cREATES AN ALIAS 'ls' that runs 'rm *' | 
+THis is my readme
